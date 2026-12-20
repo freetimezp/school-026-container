@@ -1,18 +1,1075 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <title>Project</title>
-</head>
+        <meta
+            name="description"
+            content="Noir Academy — Case 026. Learn centered containers, max-width layouts and automatic margins."
+        />
 
-<body>
-    start
+        <meta name="theme-color" content="#111110" />
 
-    <script src="./assets/js/main.js"></script>
-</body>
+        <title>CASE 026 — The Noir Academy</title>
 
+        <!-- FONTS -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500;600;700&family=Special+Elite&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- ICONS -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        />
+
+        <!-- STYLES -->
+        <link rel="stylesheet" href="./assets/css/style.css" />
+    </head>
+
+    <body>
+        <!-- =====================================
+            ATMOSPHERE
+        ====================================== -->
+
+        <div class="noise-overlay" aria-hidden="true"></div>
+        <div class="ambient-light ambient-light--red" aria-hidden="true"></div>
+
+        <!-- =====================================
+            APPLICATION
+        ====================================== -->
+
+        <div class="academy">
+            <!-- =================================
+                HEADER
+            ================================== -->
+
+            <header class="topbar">
+                <a href="#" class="brand" aria-label="Noir Academy home">
+                    <span class="brand-symbol">
+                        <i class="fa-solid fa-eye"></i>
+                    </span>
+
+                    <span class="brand-copy">
+                        <strong>Noir</strong>
+                        <small>ACADEMY OF CSS</small>
+                    </span>
+                </a>
+
+                <div class="topbar-center">
+                    <span class="status-dot"></span>
+                    <span>UNDERGROUND TRAINING DIVISION</span>
+                </div>
+
+                <div class="topbar-right">
+                    <span class="classified-label">
+                        <i class="fa-solid fa-lock"></i>
+                        CLASSIFIED
+                    </span>
+
+                    <button
+                        class="menu-toggle"
+                        id="menu-toggle"
+                        type="button"
+                        aria-label="Open navigation"
+                        aria-expanded="false"
+                    >
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- =================================
+                MAIN NAVIGATION
+            ================================== -->
+
+            <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+                <a href="#case-file" class="nav-link active">
+                    <span>01</span>
+                    THE CASE
+                </a>
+
+                <a href="#evidence" class="nav-link">
+                    <span>02</span>
+                    EVIDENCE
+                </a>
+
+                <a href="#laboratory" class="nav-link">
+                    <span>03</span>
+                    LABORATORY
+                </a>
+
+                <a href="#investigation" class="nav-link">
+                    <span>04</span>
+                    INVESTIGATION
+                </a>
+
+                <a href="#assignment" class="nav-link">
+                    <span>05</span>
+                    FINAL TASK
+                </a>
+            </nav>
+
+            <!-- =================================
+                HERO / CASE FILE
+            ================================== -->
+
+            <main>
+                <section class="hero" id="case-file">
+                    <div class="hero-background" aria-hidden="true">
+                        <div class="hero-grid"></div>
+                        <div class="hero-city"></div>
+                    </div>
+
+                    <!-- HERO CHARACTER -->
+                    <div class="hero-character" aria-hidden="true">
+                        <img
+                            src="./assets/images/card.png"
+                            alt=""
+                            class="hero-character-image"
+                        />
+                    </div>
+
+                    <div class="hero-content">
+                        <div class="case-meta">
+                            <span class="case-number"> CASE FILE № 026 </span>
+
+                            <span class="case-date">
+                                Noir CITY · DECEMBER 2026
+                            </span>
+                        </div>
+
+                        <div class="hero-eyebrow">
+                            <span></span>
+                            THE ART OF CSS LAYOUT
+                        </div>
+
+                        <h1>
+                            CONTROL<br />
+                            THE <span>WIDTH.</span>
+                        </h1>
+
+                        <p class="hero-description">
+                            Every element has a place. Every layout has a
+                            boundary. Learn how to control the chaos with
+                            centered containers, maximum widths and automatic
+                            margins.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a href="#evidence" class="button button-primary">
+                                INVESTIGATE THE CASE
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                            <span class="hero-duration">
+                                <i class="fa-regular fa-clock"></i>
+                                12 MIN INVESTIGATION
+                            </span>
+                        </div>
+
+                        <div class="hero-stamp">
+                            <span>Noir</span>
+                            <strong>026</strong>
+                            <small>APPROVED FOR TRAINING</small>
+                        </div>
+                    </div>
+
+                    <div class="hero-footer">
+                        <span>CSS FUNDAMENTALS / LAYOUT SYSTEMS</span>
+
+                        <span>
+                            SCROLL TO INVESTIGATE
+                            <i class="fa-solid fa-arrow-down"></i>
+                        </span>
+                    </div>
+                </section>
+
+                <!-- =================================
+                    INTRODUCTION
+                ================================== -->
+
+                <section class="introduction section" id="introduction">
+                    <div class="section-label">
+                        <span>FILE 01</span>
+                        <span>THE PROBLEM</span>
+                    </div>
+
+                    <div class="intro-grid">
+                        <div class="intro-heading">
+                            <span class="eyebrow">
+                                A MESSAGE FROM THE UNDERGROUND
+                            </span>
+
+                            <h2>
+                                THE CITY<br />
+                                IS <span>TOO WIDE.</span>
+                            </h2>
+
+                            <div class="red-line"></div>
+                        </div>
+
+                        <div class="intro-copy">
+                            <p class="intro-lead">
+                                A website without boundaries is a city without
+                                streets. Everything spreads everywhere.
+                            </p>
+
+                            <p>
+                                Imagine reading a newspaper stretched across an
+                                entire cinema screen. The lines become too long,
+                                the content becomes difficult to follow, and the
+                                experience falls apart.
+                            </p>
+
+                            <p>
+                                Professional layouts solve this problem by
+                                introducing a container that controls the width
+                                of the content and keeps it centered.
+                            </p>
+
+                            <div class="quote-block">
+                                <i class="fa-solid fa-quote-left"></i>
+
+                                <p>
+                                    Control the boundaries. Control the entire
+                                    operation.
+                                </p>
+
+                                <span>— THE ARCHITECT</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- =================================
+                    EVIDENCE / THREE CONCEPTS
+                ================================== -->
+
+                <section class="evidence-section section" id="evidence">
+                    <div class="section-label">
+                        <span>FILE 02</span>
+                        <span>THREE PIECES OF EVIDENCE</span>
+                    </div>
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">
+                                UNDERSTANDING THE SYSTEM
+                            </span>
+
+                            <h2>
+                                THE THREE<br />
+                                <span>RULES.</span>
+                            </h2>
+                        </div>
+
+                        <p>
+                            Three CSS properties. One powerful layout system.
+                            Study each piece of evidence carefully.
+                        </p>
+                    </div>
+
+                    <!-- EVIDENCE 01 -->
+
+                    <article class="evidence-card">
+                        <div class="evidence-number">01</div>
+
+                        <div class="evidence-main">
+                            <div class="evidence-topline">
+                                <span>FIRST CLUE</span>
+                                <span>THE BOUNDARY</span>
+                            </div>
+
+                            <h3>MAX-WIDTH</h3>
+
+                            <p>
+                                A maximum width establishes the upper limit of
+                                an element. It prevents your content from
+                                growing indefinitely on larger screens.
+                            </p>
+
+                            <div class="code-paper">
+                                <span class="code-label">CSS EVIDENCE</span>
+
+                                <pre><code>.container {
+    max-width: 1200px;
+}</code></pre>
+                            </div>
+
+                            <div class="evidence-note">
+                                <i class="fa-solid fa-lightbulb"></i>
+                                The container can be smaller, but it cannot
+                                exceed 1200 pixels.
+                            </div>
+                        </div>
+
+                        <div class="evidence-visual visual-width">
+                            <span class="visual-caption">MAXIMUM BOUNDARY</span>
+
+                            <div class="visual-screen">
+                                <div class="visual-container">
+                                    <span>1200PX MAX</span>
+                                </div>
+                            </div>
+
+                            <span class="visual-footer">
+                                CONTENT STOPS GROWING
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- EVIDENCE 02 -->
+
+                    <article class="evidence-card evidence-card--reverse">
+                        <div class="evidence-number">02</div>
+
+                        <div class="evidence-main">
+                            <div class="evidence-topline">
+                                <span>SECOND CLUE</span>
+                                <span>THE ADAPTATION</span>
+                            </div>
+
+                            <h3>WIDTH: 100%</h3>
+
+                            <p>
+                                Width controls the available horizontal space.
+                                When combined with max-width, the container can
+                                shrink naturally on smaller screens.
+                            </p>
+
+                            <div class="code-paper">
+                                <span class="code-label">CSS EVIDENCE</span>
+
+                                <pre><code>.container {
+    width: 100%;
+    max-width: 1200px;
+}</code></pre>
+                            </div>
+
+                            <div class="evidence-note">
+                                <i class="fa-solid fa-lightbulb"></i>
+                                Full available width, but never wider than the
+                                maximum boundary.
+                            </div>
+                        </div>
+
+                        <div class="evidence-visual visual-adapt">
+                            <span class="visual-caption">
+                                RESPONSIVE BEHAVIOR
+                            </span>
+
+                            <div class="device-preview">
+                                <div class="device device-desktop">
+                                    <span>DESKTOP</span>
+                                    <div class="device-content"></div>
+                                </div>
+
+                                <div class="device device-mobile">
+                                    <span>MOBILE</span>
+                                    <div class="device-content"></div>
+                                </div>
+                            </div>
+
+                            <span class="visual-footer">
+                                ONE RULE · MULTIPLE SCREENS
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- EVIDENCE 03 -->
+
+                    <article class="evidence-card">
+                        <div class="evidence-number">03</div>
+
+                        <div class="evidence-main">
+                            <div class="evidence-topline">
+                                <span>THIRD CLUE</span>
+                                <span>THE POSITION</span>
+                            </div>
+
+                            <h3>AUTO MARGINS</h3>
+
+                            <p>
+                                Automatic horizontal margins distribute the
+                                available free space equally on both sides,
+                                centering a block-level container.
+                            </p>
+
+                            <div class="code-paper">
+                                <span class="code-label">CSS EVIDENCE</span>
+
+                                <pre><code>.container {
+    margin-inline: auto;
+}</code></pre>
+                            </div>
+
+                            <div class="evidence-note">
+                                <i class="fa-solid fa-lightbulb"></i>
+                                Equal left and right margins create horizontal
+                                centering.
+                            </div>
+                        </div>
+
+                        <div class="evidence-visual visual-center">
+                            <span class="visual-caption">
+                                EQUAL DISTRIBUTION
+                            </span>
+
+                            <div class="center-preview">
+                                <div class="center-margin">AUTO</div>
+
+                                <div class="center-box">CONTENT</div>
+
+                                <div class="center-margin">AUTO</div>
+                            </div>
+
+                            <span class="visual-footer">
+                                LEFT SPACE = RIGHT SPACE
+                            </span>
+                        </div>
+                    </article>
+                </section>
+
+                <!-- =================================
+                    COMPLETE FORMULA
+                ================================== -->
+
+                <section class="formula-section section">
+                    <div class="formula-stamp">
+                        <i class="fa-solid fa-fingerprint"></i>
+                        COMBINED EVIDENCE
+                    </div>
+
+                    <div class="formula-content">
+                        <span class="eyebrow">THE MASTER FORMULA</span>
+
+                        <h2>
+                            ONE CONTAINER.<br />
+                            <span>THREE RULES.</span>
+                        </h2>
+
+                        <p>
+                            Combine the three properties to create a responsive,
+                            centered layout.
+                        </p>
+
+                        <div class="formula-code">
+                            <div class="formula-code-header">
+                                <span>THE FINAL CSS SOLUTION</span>
+
+                                <button
+                                    type="button"
+                                    class="copy-code"
+                                    data-copy=".container {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+}"
+                                >
+                                    <i class="fa-regular fa-copy"></i>
+                                    COPY
+                                </button>
+                            </div>
+
+                            <pre><code>.container {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+}</code></pre>
+                        </div>
+
+                        <div class="formula-result">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>RESPONSIVE. CENTERED. CONTROLLED.</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- =================================
+                    INTERACTIVE LABORATORY
+                ================================== -->
+
+                <section class="laboratory-section section" id="laboratory">
+                    <div class="section-label">
+                        <span>FILE 03</span>
+                        <span>EXPERIMENTAL DIVISION</span>
+                    </div>
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">HANDS-ON INVESTIGATION</span>
+
+                            <h2>
+                                THE LAYOUT<br />
+                                <span>LABORATORY.</span>
+                            </h2>
+                        </div>
+
+                        <p>
+                            Theory is not enough. Change the values, observe the
+                            result, and understand the system.
+                        </p>
+                    </div>
+
+                    <div class="lab-workspace">
+                        <div class="lab-header">
+                            <div class="lab-title">
+                                <span class="lab-indicator"></span>
+                                EXPERIMENT № 026-A
+                            </div>
+
+                            <span class="lab-status" id="lab-status">
+                                SYSTEM OPERATIONAL
+                            </span>
+                        </div>
+
+                        <div class="lab-controls">
+                            <div class="control-group">
+                                <label for="max-width-control">
+                                    MAX-WIDTH
+                                    <span id="max-width-value">900px</span>
+                                </label>
+
+                                <input
+                                    type="range"
+                                    id="max-width-control"
+                                    min="300"
+                                    max="1200"
+                                    step="50"
+                                    value="900"
+                                />
+                            </div>
+
+                            <div class="control-group">
+                                <label for="container-width-control">
+                                    WIDTH
+                                    <span id="container-width-value">100%</span>
+                                </label>
+
+                                <input
+                                    type="range"
+                                    id="container-width-control"
+                                    min="40"
+                                    max="100"
+                                    step="5"
+                                    value="100"
+                                />
+                            </div>
+
+                            <div class="control-group">
+                                <label for="container-margin-control">
+                                    MARGIN
+                                    <span id="container-margin-value">
+                                        AUTO
+                                    </span>
+                                </label>
+
+                                <div class="margin-buttons">
+                                    <button
+                                        type="button"
+                                        class="margin-option active"
+                                        data-margin="auto"
+                                    >
+                                        AUTO
+                                    </button>
+
+                                    <button
+                                        type="button"
+                                        class="margin-option"
+                                        data-margin="0"
+                                    >
+                                        0
+                                    </button>
+                                </div>
+                            </div>
+
+                            <button
+                                type="button"
+                                class="lab-reset"
+                                id="lab-reset"
+                            >
+                                <i class="fa-solid fa-rotate-left"></i>
+                                RESET EXPERIMENT
+                            </button>
+                        </div>
+
+                        <div class="lab-stage">
+                            <div class="stage-top">
+                                <span>LIVE PREVIEW</span>
+                                <span>DESKTOP VIEWPORT</span>
+                            </div>
+
+                            <div class="stage-viewport" id="stage-viewport">
+                                <div
+                                    class="stage-container"
+                                    id="stage-container"
+                                >
+                                    <div class="stage-inner">
+                                        <span class="stage-tag">
+                                            YOUR CONTAINER
+                                        </span>
+
+                                        <h3>NOIR<br />INSIDE THE GRID.</h3>
+
+                                        <p>
+                                            Every great layout begins with a
+                                            boundary.
+                                        </p>
+
+                                        <div class="stage-lines">
+                                            <span></span>
+                                            <span></span>
+                                            <span></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="stage-measurements">
+                                <div>
+                                    <span>CONTAINER WIDTH</span>
+                                    <strong id="actual-width">900px</strong>
+                                </div>
+
+                                <div>
+                                    <span>MAXIMUM WIDTH</span>
+                                    <strong id="actual-max">900px</strong>
+                                </div>
+
+                                <div>
+                                    <span>POSITION</span>
+                                    <strong id="actual-position">
+                                        CENTERED
+                                    </strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lab-console">
+                            <span class="console-label">
+                                <i class="fa-solid fa-terminal"></i>
+                                SYSTEM OUTPUT
+                            </span>
+
+                            <p id="lab-console-message" aria-live="polite">
+                                > Container initialized. Maximum width set to
+                                900px. Automatic margins active.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- =================================
+                    RESPONSIVE INVESTIGATION
+                ================================== -->
+
+                <section
+                    class="investigation-section section"
+                    id="investigation"
+                >
+                    <div class="section-label">
+                        <span>FILE 04</span>
+                        <span>FIELD INVESTIGATION</span>
+                    </div>
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">BREAKING THE BOUNDARIES</span>
+
+                            <h2>
+                                EVERY SCREEN<br />
+                                <span>MATTERS.</span>
+                            </h2>
+                        </div>
+
+                        <p>
+                            A good container must adapt to the available
+                            viewport without creating horizontal overflow.
+                        </p>
+                    </div>
+
+                    <div class="responsive-grid">
+                        <article class="responsive-card">
+                            <div class="responsive-card-header">
+                                <span>01 / LARGE SCREENS</span>
+                                <i class="fa-solid fa-desktop"></i>
+                            </div>
+
+                            <div class="responsive-art desktop-art">
+                                <div class="responsive-container">
+                                    <span>MAX-WIDTH</span>
+                                </div>
+                            </div>
+
+                            <h3>DESKTOP</h3>
+
+                            <p>
+                                Content reaches its maximum width and remaining
+                                space is distributed equally between both sides.
+                            </p>
+
+                            <code>max-width: 1200px;</code>
+                        </article>
+
+                        <article class="responsive-card">
+                            <div class="responsive-card-header">
+                                <span>02 / MEDIUM SCREENS</span>
+                                <i class="fa-solid fa-tablet-screen-button"></i>
+                            </div>
+
+                            <div class="responsive-art tablet-art">
+                                <div class="responsive-container">
+                                    <span>FLUID WIDTH</span>
+                                </div>
+                            </div>
+
+                            <h3>TABLET</h3>
+
+                            <p>
+                                The available width becomes smaller, so the
+                                container naturally shrinks with the viewport.
+                            </p>
+
+                            <code>width: 100%;</code>
+                        </article>
+
+                        <article class="responsive-card">
+                            <div class="responsive-card-header">
+                                <span>03 / SMALL SCREENS</span>
+                                <i class="fa-solid fa-mobile-screen"></i>
+                            </div>
+
+                            <div class="responsive-art mobile-art">
+                                <div class="responsive-container">
+                                    <span>ADAPTABLE</span>
+                                </div>
+                            </div>
+
+                            <h3>MOBILE</h3>
+
+                            <p>
+                                The container respects the smaller available
+                                space. Additional inner padding protects the
+                                content.
+                            </p>
+
+                            <code>padding-inline: 20px;</code>
+                        </article>
+                    </div>
+
+                    <div class="warning-note">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+                        <div>
+                            <strong>IMPORTANT DISTINCTION</strong>
+
+                            <p>
+                                Width and maximum width are not the same. A
+                                fixed width can overflow a narrow screen. A
+                                fluid width with a maximum limit is much more
+                                flexible.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- =================================
+                    COMMON MISTAKES
+                ================================== -->
+
+                <section class="mistakes-section section">
+                    <div class="section-label">
+                        <span>FILE 05</span>
+                        <span>CRIMINAL RECORDS</span>
+                    </div>
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">LEARN FROM THE MISTAKES</span>
+
+                            <h2>
+                                THE USUAL<br />
+                                <span>SUSPECTS.</span>
+                            </h2>
+                        </div>
+                    </div>
+
+                    <div class="mistakes-list">
+                        <article class="mistake-item">
+                            <span class="mistake-number">01</span>
+
+                            <div class="mistake-copy">
+                                <h3>Missing automatic margins</h3>
+
+                                <p>
+                                    Setting max-width alone does not center a
+                                    container. It only limits its size.
+                                </p>
+                            </div>
+
+                            <div class="mistake-code">
+                                <code>max-width: 1200px;</code>
+                                <span class="mistake-badge">INCOMPLETE</span>
+                            </div>
+                        </article>
+
+                        <article class="mistake-item">
+                            <span class="mistake-number">02</span>
+
+                            <div class="mistake-copy">
+                                <h3>Using fixed width everywhere</h3>
+
+                                <p>
+                                    A fixed width can exceed the available
+                                    viewport on smaller devices.
+                                </p>
+                            </div>
+
+                            <div class="mistake-code">
+                                <code>width: 1200px;</code>
+                                <span class="mistake-badge">RISKY</span>
+                            </div>
+                        </article>
+
+                        <article class="mistake-item">
+                            <span class="mistake-number">03</span>
+
+                            <div class="mistake-copy">
+                                <h3>
+                                    Confusing horizontal and vertical centering
+                                </h3>
+
+                                <p>
+                                    Auto margins on the inline axis center a
+                                    block horizontally. They do not
+                                    automatically center it vertically.
+                                </p>
+                            </div>
+
+                            <div class="mistake-code">
+                                <code>margin-inline: auto;</code>
+                                <span class="mistake-badge">KNOW THE AXIS</span>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- =================================
+                    FINAL ASSIGNMENT
+                ================================== -->
+
+                <section class="assignment-section section" id="assignment">
+                    <div class="assignment-background"></div>
+
+                    <div class="assignment-content">
+                        <div class="assignment-topline">
+                            <span>FINAL OPERATION</span>
+                            <span>MISSION № 026</span>
+                        </div>
+
+                        <span class="eyebrow">YOUR FINAL CHALLENGE</span>
+
+                        <h2>
+                            FIX THE<br />
+                            <span>CHAOS.</span>
+                        </h2>
+
+                        <p>
+                            An unknown developer has created a layout that
+                            stretches beyond the boundaries of the screen. The
+                            content is unreadable. The mission is yours.
+                        </p>
+
+                        <div class="assignment-brief">
+                            <div class="brief-header">
+                                <i
+                                    class="fa-solid fa-file-circle-exclamation"
+                                ></i>
+                                MISSION BRIEF
+                            </div>
+
+                            <ul>
+                                <li>
+                                    <i class="fa-solid fa-xmark"></i>
+                                    Prevent the container from growing
+                                    indefinitely.
+                                </li>
+
+                                <li>
+                                    <i class="fa-solid fa-xmark"></i>
+                                    Make the layout responsive.
+                                </li>
+
+                                <li>
+                                    <i class="fa-solid fa-xmark"></i>
+                                    Center the container horizontally.
+                                </li>
+
+                                <li>
+                                    <i class="fa-solid fa-xmark"></i>
+                                    Protect the content with inner spacing.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="assignment-code">
+                            <span>YOUR STARTING POINT</span>
+
+                            <pre><code>.container {
+    width: 1200px;
+}</code></pre>
+
+                            <div class="assignment-hint">
+                                <i class="fa-solid fa-lightbulb"></i>
+                                Find the three missing CSS rules.
+                            </div>
+                        </div>
+
+                        <a
+                            href="#knowledge-check"
+                            class="button button-primary"
+                        >
+                            ACCEPT THE MISSION
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="assignment-seal">
+                        NOIR<br />ACADEMY<br />
+                        <span>CASE 026</span>
+                    </div>
+                </section>
+
+                <!-- =================================
+                    KNOWLEDGE CHECK
+                ================================== -->
+
+                <section class="knowledge-section section" id="knowledge-check">
+                    <div class="section-label">
+                        <span>FILE 06</span>
+                        <span>FINAL VERIFICATION</span>
+                    </div>
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">TEST YOUR KNOWLEDGE</span>
+
+                            <h2>
+                                ARE YOU<br />
+                                <span>IN CONTROL?</span>
+                            </h2>
+                        </div>
+
+                        <p>
+                            Review the evidence. Answer the questions. Prove
+                            that you understand the system.
+                        </p>
+                    </div>
+
+                    <div class="knowledge-card">
+                        <div class="knowledge-icon">
+                            <i class="fa-solid fa-fingerprint"></i>
+                        </div>
+
+                        <span class="knowledge-label">
+                            KNOWLEDGE VERIFICATION
+                        </span>
+
+                        <h3>THE FINAL TEST</h3>
+
+                        <p>
+                            You have completed the investigation. Now put your
+                            knowledge to the test.
+                        </p>
+
+                        <div class="knowledge-stats">
+                            <div>
+                                <strong>026</strong>
+                                <span>CASE NUMBER</span>
+                            </div>
+
+                            <div>
+                                <strong>20</strong>
+                                <span>QUESTIONS</span>
+                            </div>
+
+                            <div>
+                                <strong>100%</strong>
+                                <span>YOUR TARGET</span>
+                            </div>
+                        </div>
+
+                        <button
+                            type="button"
+                            class="button button-primary"
+                            id="start-test"
+                        >
+                            BEGIN VERIFICATION
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                        <p class="knowledge-disclaimer">
+                            TEST INTERFACE WILL BE INITIALIZED IN THE NEXT
+                            MODULE.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- =================================
+                    COMPLETION
+                ================================== -->
+
+                <section class="completion-section">
+                    <div class="completion-seal">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+
+                    <span class="eyebrow">INVESTIGATION COMPLETE</span>
+
+                    <h2>CASE <span>CLOSED.</span></h2>
+
+                    <p>
+                        The boundaries are established. The layout is under
+                        control. Design is a little more organized today.
+                    </p>
+
+                    <div class="completion-signature">
+                        <span>SCHOOL ACADEMY</span>
+                        <strong>END OF FILE 026</strong>
+                    </div>
+                </section>
+            </main>
+
+            <!-- =================================
+                FOOTER
+            ================================== -->
+
+            <footer class="footer">
+                <div class="footer-brand">
+                    <i class="fa-solid fa-eye"></i>
+                    <span>NOIR ACADEMY</span>
+                </div>
+
+                <p>LEARN THE RULES. CONTROL THE CHAOS.</p>
+
+                <div class="footer-meta">
+                    <span>FRONTEND DEVELOPMENT TRAINING</span>
+                    <span>© 2026 · CASE 026</span>
+                </div>
+            </footer>
+        </div>
+
+        <!-- =====================================
+            JAVASCRIPT
+        ====================================== -->
+
+        <script src="./assets/js/main.js"></script>
+    </body>
 </html>
